@@ -100,7 +100,7 @@
         <irregular>1</irregular>
         <voice>
           <KeySig>
-            <accidental>-3</accidental>
+            <accidental>-2</accidental>
             </KeySig>
           <TimeSig>
             <sigN>3</sigN>
@@ -3095,7 +3095,7 @@
       <Measure len="3/8">
         <voice>
           <KeySig>
-            <accidental>-3</accidental>
+            <accidental>-2</accidental>
             </KeySig>
           <TimeSig>
             <sigN>3</sigN>

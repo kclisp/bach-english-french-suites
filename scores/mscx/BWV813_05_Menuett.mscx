@@ -99,7 +99,7 @@
       <Measure>
         <voice>
           <KeySig>
-            <accidental>-3</accidental>
+            <accidental>-2</accidental>
             </KeySig>
           <TimeSig>
             <sigN>3</sigN>
@@ -1955,7 +1955,7 @@
       <Measure>
         <voice>
           <KeySig>
-            <accidental>-3</accidental>
+            <accidental>-2</accidental>
             </KeySig>
           <TimeSig>
             <sigN>3</sigN>
