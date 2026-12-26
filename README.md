@@ -15,6 +15,7 @@ BWV 806–817 as MuseScore files, MusicXML and note tables: the transcription of
 | `manuscripts` | the departures from the NBA and what each copy has there (`departures.md`; as a table, `readings.tsv`) |
 | `docs` | the editorial rules, the known gaps, the methods, the page maps |
 | `compare/BWV812/index.html` | French Suite 1 side by side, bar under bar: this text, both NBA versions, the BGA, DCML and six manuscripts. **[Open it online](https://kclisp.github.io/bach-english-french-suites/compare/BWV812/)**, or from a download in a browser. The other suites don't have such a page yet |
+| `index.html` | [the front page](https://kclisp.github.io/bach-english-french-suites/), with a download for each movement |
 | `tools/compare.py` | checks that the list of changes is complete |
 
 ## The changes by kind
