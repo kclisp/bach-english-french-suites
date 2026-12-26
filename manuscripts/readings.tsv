@@ -1,0 +1,91 @@
+movement	mn	copy	reads	agrees	nba
+BWV806_04_Courante_II	21	Am.B 489	one stem	as this edition	B3 with two stems
+BWV806_04_Courante_II	21	Rara I, 21	one stem	as this edition	B3 with two stems
+BWV807_01_Prelude	63	P 1072	G3, then F♯3	as this edition	A3
+BWV807_01_Prelude	63	N.Mus.ms. 365	G3, then F♯3	as this edition	A3
+BWV807_03_Courante	12	N.Mus.ms. 365	halves, no rest	as this edition	the last chord on halves, then an eighth rest on each staff
+BWV807_03_Courante	24	P 1072	halves, no rest	as this edition	the last chord on halves, then an eighth rest on each staff
+BWV807_03_Courante	24	N.Mus.ms. 365	halves, no rest	as this edition	the last chord on halves, then an eighth rest on each staff
+BWV807_04_Sarabande	22	P 1072	no tie	as this edition	tied over from m. 21
+BWV807_04_Sarabande	22	N.Mus.ms. 365	no tie	as this edition	tied over from m. 21
+BWV807_04_Sarabande	22	P 803	no tie	as this edition	tied over from m. 21
+BWV807_04_Sarabande	22	N.Mus.ms. 10484	no tie	as this edition	tied over from m. 21
+BWV807_04_Sarabande	22	Am.B 489	an arc after m. 21's G5 that ends before the bar line, probably the tie	as the NBA	tied over from m. 21
+BWV807_04a_Agrements_de_la_Sarabande	22	P 1072	no tie	as this edition	tied over from m. 21
+BWV807_04a_Agrements_de_la_Sarabande	22	N.Mus.ms. 365	no tie	as this edition	tied over from m. 21
+BWV807_04a_Agrements_de_la_Sarabande	22	P 803	no tie	as this edition	tied over from m. 21
+BWV807_04a_Agrements_de_la_Sarabande	22	Am.B 489	no tie	as this edition	tied over from m. 21
+BWV807_04a_Agrements_de_la_Sarabande	22	N.Mus.ms. 10484	no tie	as this edition	tied over from m. 21
+BWV808_01_Prelude	6	P 1072	G2 B♭2 D3 G3	as this edition	G2 B♭2 D3
+BWV808_01_Prelude	6	N.Mus.ms. 365	G2 B♭2 D3 G3	as this edition	G2 B♭2 D3
+BWV808_01_Prelude	6	Am.B 489	G2 B♭2 D3 G3	as this edition	G2 B♭2 D3
+BWV808_01_Prelude	33	P 1072	the 16th only	as this edition	a 16th and a quarter, one head with two stems
+BWV808_01_Prelude	33	N.Mus.ms. 365	the 16th only	as this edition	a 16th and a quarter, one head with two stems
+BWV808_01_Prelude	33	Am.B 489	the 16th only	as this edition	a 16th and a quarter, one head with two stems
+BWV808_01_Prelude	33	Fétis 7327	the 16th only	as this edition	a 16th and a quarter, one head with two stems
+BWV808_01_Prelude	33	Rara I, 11	"a second stem, for the ending of the repeat (""Fine"")"	as the NBA	a 16th and a quarter, one head with two stems
+BWV810_07_Gigue	12	P 1072	a small arc between the two	as the NBA	tied over from the soprano's 16th
+BWV810_07_Gigue	12	Rara I, 12	no tie	as this edition	tied over from the soprano's 16th
+BWV810_07_Gigue	12	N.Mus.ms. 365	no tie	as this edition	tied over from the soprano's 16th
+BWV810_07_Gigue	12	Am.B 489	no tie	as this edition	tied over from the soprano's 16th
+BWV811_01_Prelude	2	P 1072	tied over from m. 1	as this edition	struck again
+BWV811_01_Prelude	2	Rara I, 22	tied over from m. 1	as this edition	struck again
+BWV811_01_Prelude	2	N.Mus.ms. 365	tied over from m. 1	as this edition	struck again
+BWV811_01_Prelude	2	Am.B 489	tied over from m. 1	as this edition	struck again
+BWV811_01_Prelude	20	P 1072	E4 a quarter, then A3 with the upper voice's stem	as this edition	E4 a dotted quarter
+BWV811_01_Prelude	20	Rara I, 22	E4 a quarter, then A3 with the upper voice's stem	as this edition	E4 a dotted quarter
+BWV811_01_Prelude	20	N.Mus.ms. 365	E4 a quarter, then A3 with the upper voice's stem	as this edition	E4 a dotted quarter
+BWV811_01_Prelude	20	Am.B 489	E4 a quarter, then A3 with the upper voice's stem	as this edition	E4 a dotted quarter
+BWV812_01_Allemande	4	P 225	A4 an eighth without a dot, then B♭4 A4 as two 16ths: a third rhythm	another reading	as ours
+BWV812_01_Allemande	4	P 418	A4 dotted, one B♭4 16th	as DCML	as ours
+BWV812_01_Allemande	4	P 420	A4 dotted, one B♭4 16th	as DCML	as ours
+BWV812_01_Allemande	4	P 1221	A4 dotted, one B♭4 16th	as DCML	as ours
+BWV812_01_Allemande	4	Music Deposit 88	A4 dotted, one B♭4 16th	as DCML	as ours
+BWV812_01_Allemande	7	P 225	dotted eighth and two 32nds	as this edition	as ours
+BWV812_01_Allemande	7	P 418	eighth and two 16ths	as DCML	as ours
+BWV812_01_Allemande	7	P 420	eighth and two 16ths	as DCML	as ours
+BWV812_01_Allemande	7	P 1221	eighth and two 16ths	as DCML	as ours
+BWV812_01_Allemande	7	Music Deposit 88	eighth and two 16ths; the second hand changed them to dotted eighth and 32nds	as DCML	as ours
+BWV812_02_Courante	14	P 224	all three dotted	as this edition	A4 and F♯4 plain quarters, in both versions
+BWV812_02_Courante	14	P 225	all three dotted	as this edition	A4 and F♯4 plain quarters, in both versions
+BWV812_02_Courante	14	P 418	all three dotted, the lower two dots smaller	as this edition	A4 and F♯4 plain quarters, in both versions
+BWV812_02_Courante	14	P 420	all three dotted	as this edition	A4 and F♯4 plain quarters, in both versions
+BWV812_02_Courante	14	P 1221	all three dotted	as this edition	A4 and F♯4 plain quarters, in both versions
+BWV812_02_Courante	14	Music Deposit 88	plain quarters; the second hand added both dots in brackets	as the NBA	A4 and F♯4 plain quarters, in both versions
+BWV812_03_Sarabande	3	P 224	six eighths, no B♭4	as this edition	B♭4 G4, two 16ths (later version); a G4 eighth (earlier version)
+BWV812_03_Sarabande	3	P 225	six eighths, no B♭4	as this edition	B♭4 G4, two 16ths (later version); a G4 eighth (earlier version)
+BWV812_03_Sarabande	3	P 418	six eighths, no B♭4	as this edition	B♭4 G4, two 16ths (later version); a G4 eighth (earlier version)
+BWV812_03_Sarabande	3	P 420	six eighths, no B♭4; the last two heads are damaged	as this edition	B♭4 G4, two 16ths (later version); a G4 eighth (earlier version)
+BWV812_03_Sarabande	3	P 1221	a small B♭4 put in before the G4, with a short second beam	as the NBA	B♭4 G4, two 16ths (later version); a G4 eighth (earlier version)
+BWV812_03_Sarabande	3	Music Deposit 88	six eighths, no B♭4	as this edition	B♭4 G4, two 16ths (later version); a G4 eighth (earlier version)
+BWV812_03_Sarabande	6	P 224	six eighths, no A4 before the B♭4	as this edition	A4 B♭4, two 16ths (later version); a B♭4 eighth (earlier version)
+BWV812_03_Sarabande	6	P 225	six eighths, no A4 before the B♭4	as this edition	A4 B♭4, two 16ths (later version); a B♭4 eighth (earlier version)
+BWV812_03_Sarabande	6	P 418	six eighths, no A4 before the B♭4	as this edition	A4 B♭4, two 16ths (later version); a B♭4 eighth (earlier version)
+BWV812_03_Sarabande	6	P 420	six eighths, no A4 before the B♭4	as this edition	A4 B♭4, two 16ths (later version); a B♭4 eighth (earlier version)
+BWV812_03_Sarabande	6	P 1221	a tiny A4 put in before the B♭4, with a short second beam (the bar runs over two lines)	as the NBA	A4 B♭4, two 16ths (later version); a B♭4 eighth (earlier version)
+BWV812_03_Sarabande	23	P 224	two stems at both	as this edition	as ours
+BWV812_03_Sarabande	23	P 225	two stems at both	as this edition	as ours
+BWV812_03_Sarabande	23	P 418	one stem at the C♯4, two at the A3	another reading	as ours
+BWV812_03_Sarabande	23	P 420	two stems at both	as this edition	as ours
+BWV812_03_Sarabande	23	P 1221	one stem at both	as DCML	as ours
+BWV812_03_Sarabande	23	Music Deposit 88	one stem at both; the second hand added a second	as DCML	as ours
+BWV813_01_Allemande	7	P 225	16th, 32nd, 32nd, eighth	as this edition	eighth, 32nd, 32nd, 16th by the beams, but spaced as the other rhythm (later version)
+BWV813_01_Allemande	7	P 420	16th, 32nd, 32nd, eighth	as this edition	eighth, 32nd, 32nd, 16th by the beams, but spaced as the other rhythm (later version)
+BWV813_01_Allemande	7	P 1221	16th, 32nd, 32nd, eighth	as this edition	eighth, 32nd, 32nd, 16th by the beams, but spaced as the other rhythm (later version)
+BWV813_01_Allemande	7	P 418	begins so; the second beam runs on to the last G4, a 16th too short	another reading	eighth, 32nd, 32nd, 16th by the beams, but spaced as the other rhythm (later version)
+BWV814_02_Courante	12	P 418	halves, no rest	as this edition	the last chord on halves, then an eighth rest on each staff
+BWV814_02_Courante	12	P 1221	halves, no rest	as this edition	the last chord on halves, then an eighth rest on each staff
+BWV814_02_Courante	12	P 804	halves, no rest	as this edition	the last chord on halves, then an eighth rest on each staff
+BWV814_02_Courante	28	P 418	halves, no rest	as this edition	the last chord on halves, then an eighth rest on each staff
+BWV814_02_Courante	28	P 1221	halves, no rest	as this edition	the last chord on halves, then an eighth rest on each staff
+BWV814_03_Sarabande	8	P 418	16th, eighth	as this edition	eighth, 16th by the beam's stub, but spaced as the other rhythm (later version)
+BWV814_03_Sarabande	8	P 1221	16th, eighth	as this edition	eighth, 16th by the beam's stub, but spaced as the other rhythm (later version)
+BWV814_03_Sarabande	8	P 804	16th, eighth	as this edition	eighth, 16th by the beam's stub, but spaced as the other rhythm (later version)
+BWV816_02_Courante	1	P 420	every note with a flag, then eighth rests	as this edition	G5 an eighth, the other notes quarters (later version)
+BWV816_02_Courante	1	P 1221	every note with a flag, then eighth rests	as this edition	G5 an eighth, the other notes quarters (later version)
+BWV816_02_Courante	1	Peters Ms. 8, 7	every note with a flag, then eighth rests	as this edition	G5 an eighth, the other notes quarters (later version)
+BWV816_02_Courante	1	P 224	the earlier version's thinner chord: B4 and G3 quarters	another reading	G5 an eighth, the other notes quarters (later version)
+BWV816_02_Courante	1	SA 4274	the earlier version's thinner chord: G3 a quarter	another reading	G5 an eighth, the other notes quarters (later version)
+BWV816_02_Courante	16	P 420	a 16th D4	as this edition	a 16th rest
+BWV816_02_Courante	16	P 1221	a 16th D4	as this edition	a 16th rest
+BWV816_02_Courante	16	P 224	no D4 (earlier version)	as the NBA	a 16th rest

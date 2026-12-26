@@ -1,0 +1,130 @@
+movement	edition	from_page	to_page
+BWV806_01_Prelude	NBA V/7	2.0	4.0
+BWV806_02_Allemande	NBA V/7	4.0	8.0
+BWV806_03_Courante_I	NBA V/7	8.0	9.0
+BWV806_04_Courante_II	NBA V/7	9.0	10.0
+BWV806_05_Double_I	NBA V/7	10.0	12.0
+BWV806_06_Double_II	NBA V/7	12.0	14.0
+BWV806_07_Sarabande	NBA V/7	14.0	15.33
+BWV806_08_Bouree_I	NBA V/7	15.33	17.0
+BWV806_09_Bouree_II	NBA V/7	17.0	18.0
+BWV806_10_Gigue	NBA V/7	18.0	20.0
+BWV807_01_Prelude	NBA V/7	20.0	28.0
+BWV807_02_Allemande	NBA V/7	28.0	30.0
+BWV807_03_Courante	NBA V/7	30.0	31.17
+BWV807_04_Sarabande	NBA V/7	31.17	32.0
+BWV807_04a_Agrements_de_la_Sarabande	NBA V/7	32.0	33.0
+BWV807_05_Bourree_I	NBA V/7	33.0	35.0
+BWV807_06_Bourree_II	NBA V/7	35.0	36.0
+BWV807_07_Gigue	NBA V/7	36.0	38.0
+BWV808_01_Prelude	NBA V/7	38.0	44.0
+BWV808_02_Allemande	NBA V/7	44.0	46.0
+BWV808_03_Courante	NBA V/7	46.0	48.0
+BWV808_04_Sarabande	NBA V/7	48.0	48.83
+BWV808_04a_Agrements_de_la_Sarabande	NBA V/7	48.83	50.0
+BWV808_05_Gavotte_I	NBA V/7	50.0	51.33
+BWV808_06_Gavotte_II	NBA V/7	51.33	52.0
+BWV808_07_Gigue	NBA V/7	52.0	54.0
+BWV809_01_Prelude	NBA V/7	54.0	62.0
+BWV809_02_Allemande	NBA V/7	62.0	64.0
+BWV809_03_Courante	NBA V/7	64.0	65.0
+BWV809_04_Sarabande	NBA V/7	65.0	66.0
+BWV809_05_Menuett_I	NBA V/7	66.0	67.0
+BWV809_06_Menuett_II	NBA V/7	67.0	68.0
+BWV809_07_Gigue	NBA V/7	68.0	70.0
+BWV810_01_Prelude	NBA V/7	70.0	78.0
+BWV810_02_Allemande	NBA V/7	78.0	80.0
+BWV810_03_Courante	NBA V/7	80.0	82.0
+BWV810_04_Sarabande	NBA V/7	82.0	84.0
+BWV810_05_Passepied_I	NBA V/7	84.0	86.0
+BWV810_06_Passepied_II	NBA V/7	86.0	86.67
+BWV810_07_Gigue	NBA V/7	86.67	90.0
+BWV811_01_Prelude	NBA V/7	90.0	102.0
+BWV811_02_Allemande	NBA V/7	102.0	104.0
+BWV811_03_Courante	NBA V/7	104.0	106.0
+BWV811_04_Sarabande	NBA V/7	106.0	106.67
+BWV811_05_Double	NBA V/7	106.67	108.0
+BWV811_06_Gavotte_I	NBA V/7	108.0	109.0
+BWV811_07_Gavotte_II	NBA V/7	109.0	110.0
+BWV811_08_Gigue	NBA V/7	110.0	114.0
+BWV812_01_Allemande	NBA V/8, Version A	2	4
+BWV812_01_Allemande	NBA V/8, Version B	2.0	4.0
+BWV812_02_Courante	NBA V/8, Version A	4	5.33
+BWV812_02_Courante	NBA V/8, Version B	4.0	5.17
+BWV812_03_Sarabande	NBA V/8, Version A	5.33	6
+BWV812_03_Sarabande	NBA V/8, Version B	5.17	6.0
+BWV812_04_Menuett_I	NBA V/8, Version A	6	6.83
+BWV812_04_Menuett_I	NBA V/8, Version B	6.0	6.83
+BWV812_05_Menuett_II	NBA V/8, Version A	6.83	8
+BWV812_05_Menuett_II	NBA V/8, Version B	6.83	8.0
+BWV812_06_Gigue	NBA V/8, Version A	8	10
+BWV812_06_Gigue	NBA V/8, Version B	8.0	10.0
+BWV813_01_Allemande	NBA V/8, Version A	10	12
+BWV813_01_Allemande	NBA V/8, Version B	10.0	12.0
+BWV813_02_Courante	NBA V/8, Version A	12	14
+BWV813_02_Courante	NBA V/8, Version B	12.0	13.67
+BWV813_03_Sarabande	NBA V/8, Version A	14	16
+BWV813_03_Sarabande	NBA V/8, Version B	13.67	15.0
+BWV813_04_Air	NBA V/8, Version A	16	17
+BWV813_04_Air	NBA V/8, Version B	15.0	16.0
+BWV813_05_Menuett	NBA V/8, Version A	17	18
+BWV813_05_Menuett	NBA V/8, Version B	16.0	17.0
+BWV813_06_Gigue	NBA V/8, Version A	18	20
+BWV813_06_Gigue	NBA V/8, Version B	18.0	20.0
+BWV814_01_Allemande	NBA V/8, Version A	20	22
+BWV814_01_Allemande	NBA V/8, Version B	20.0	22.0
+BWV814_02_Courante	NBA V/8, Version A	22	24
+BWV814_02_Courante	NBA V/8, Version B	22.0	24.0
+BWV814_03_Sarabande	NBA V/8, Version A	24	25
+BWV814_03_Sarabande	NBA V/8, Version B	24.0	25.0
+BWV814_04_Gavotte	NBA V/8, Version A	25	26
+BWV814_04_Gavotte	NBA V/8, Version B	25.0	26.0
+BWV814_05_Menuett	NBA V/8, Version A	26	27.17
+BWV814_05_Menuett	NBA V/8, Version B	26.0	27.17
+BWV814_06_Trio	NBA V/8, Version A	27.17	28
+BWV814_06_Trio	NBA V/8, Version B	27.17	28.0
+BWV814_07_Gigue	NBA V/8, Version A	28	30
+BWV814_07_Gigue	NBA V/8, Version B	28.0	30.0
+BWV815_01_Allemande	NBA V/8, Version A	30	32
+BWV815_01_Allemande	NBA V/8, Version B	30.0	32.0
+BWV815_02_Courante	NBA V/8, Version A	32	34
+BWV815_02_Courante	NBA V/8, Version B	32.0	34.0
+BWV815_03_Sarabande	NBA V/8, Version A	34	35
+BWV815_03_Sarabande	NBA V/8, Version B	34.0	35.0
+BWV815_04_Gavotte	NBA V/8, Version A	35	36
+BWV815_04_Gavotte	NBA V/8, Version B	35.0	36.0
+BWV815_05_Air	NBA V/8, Version A	36	38
+BWV815_05_Air	NBA V/8, Version B	36.0	37.4
+BWV815_06_Menuett	NBA V/8, Version B	37.4	38.0
+BWV815_07_Gigue	NBA V/8, Version A	38	40
+BWV815_07_Gigue	NBA V/8, Version B	38.0	40.0
+BWV816_01_Allemande	NBA V/8, Version A	40	42
+BWV816_01_Allemande	NBA V/8, Version B	40.0	42.0
+BWV816_02_Courante	NBA V/8, Version A	42	44
+BWV816_02_Courante	NBA V/8, Version B	42.0	44.0
+BWV816_03_Sarabande	NBA V/8, Version A	44	46
+BWV816_03_Sarabande	NBA V/8, Version B	44.0	46.0
+BWV816_04_Gavotte	NBA V/8, Version A	46	47
+BWV816_04_Gavotte	NBA V/8, Version B	46.0	47.0
+BWV816_05_Bourree	NBA V/8, Version A	47	48
+BWV816_05_Bourree	NBA V/8, Version B	47.0	48.0
+BWV816_06_Loure	NBA V/8, Version A	48	48.83
+BWV816_06_Loure	NBA V/8, Version B	48.0	48.83
+BWV816_07_Gigue	NBA V/8, Version A	48.83	52
+BWV816_07_Gigue	NBA V/8, Version B	48.83	52.0
+BWV817_01_Allemande	NBA V/8, Version A	52	54
+BWV817_01_Allemande	NBA V/8, Version B	54.0	56.0
+BWV817_02_Courante	NBA V/8, Version A	54	56
+BWV817_02_Courante	NBA V/8, Version B	56.0	58.0
+BWV817_03_Sarabande	NBA V/8, Version A	56	57
+BWV817_03_Sarabande	NBA V/8, Version B	58.0	59.17
+BWV817_04_Gavotte	NBA V/8, Version A	57	58
+BWV817_04_Gavotte	NBA V/8, Version B	59.17	60.0
+BWV817_05_Polonaise	NBA V/8, Version A	58	58.83
+BWV817_05_Polonaise	NBA V/8, Version B	60.0	60.83
+BWV817_06_Bourree	NBA V/8, Version A	58.83	60
+BWV817_06_Bourree	NBA V/8, Version B	60.83	62.0
+BWV817_07_Gigue	NBA V/8, Version A	60	62
+BWV817_07_Gigue	NBA V/8, Version B	62.0	64.0
+BWV817_08_Menuett	NBA V/8, Version A	62	63
+BWV817_08_Menuett	NBA V/8, Version B	64.0	65.0
