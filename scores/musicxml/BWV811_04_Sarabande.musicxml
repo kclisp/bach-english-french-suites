@@ -12,7 +12,7 @@
     <rights>CC BY-NC-SA 4.0. DCML corpus bach_en_fr_suites 2.2, corrected against the Neue Bach-Ausgabe</rights>
     <encoding>
       <software>MuseScore Studio 4.7.3</software>
-      <encoding-date>2026-12-26</encoding-date>
+      <encoding-date>2026-12-29</encoding-date>
       <supports element="accidental" type="yes"/>
       <supports element="beam" type="yes"/>
       <supports element="print" attribute="new-page" type="yes" value="yes"/>
@@ -566,18 +566,28 @@
         <stem>up</stem>
         <staff>2</staff>
         </note>
-      <note default-x="67.96" default-y="-115" print-object="no">
-        <rest/>
+      <note default-x="67.96" default-y="-110">
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+          </pitch>
         <duration>16</duration>
         <voice>5</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
         </note>
-      <note default-x="122.92" default-y="-115" print-object="no">
-        <rest/>
+      <note default-x="122.92" default-y="-110">
+        <pitch>
+          <step>G</step>
+          <alter>1</alter>
+          <octave>3</octave>
+          </pitch>
         <duration>16</duration>
         <voice>5</voice>
         <type>half</type>
+        <accidental>sharp</accidental>
+        <stem>down</stem>
         <staff>2</staff>
         </note>
       <backup>
@@ -595,30 +605,12 @@
         <stem>down</stem>
         <staff>2</staff>
         </note>
-      <note default-x="67.96" default-y="-110">
-        <pitch>
-          <step>G</step>
-          <octave>3</octave>
-          </pitch>
+      <forward>
         <duration>16</duration>
-        <voice>6</voice>
-        <type>half</type>
-        <stem>down</stem>
-        <staff>2</staff>
-        </note>
-      <note default-x="122.92" default-y="-110">
-        <pitch>
-          <step>G</step>
-          <alter>1</alter>
-          <octave>3</octave>
-          </pitch>
+        </forward>
+      <forward>
         <duration>16</duration>
-        <voice>6</voice>
-        <type>half</type>
-        <accidental>sharp</accidental>
-        <stem>down</stem>
-        <staff>2</staff>
-        </note>
+        </forward>
       </measure>
     <measure number="4" width="195.56">
       <note default-x="19.72" default-y="-15">

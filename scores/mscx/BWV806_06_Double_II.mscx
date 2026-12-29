@@ -1403,6 +1403,7 @@
                 </Slur>
               <next>
                 <location>
+                  <voices>2</voices>
                   <fractions>1/8</fractions>
                   </location>
                 </next>
@@ -1496,6 +1497,7 @@
             <Spanner type="Slur">
               <prev>
                 <location>
+                  <voices>-2</voices>
                   <fractions>-1/8</fractions>
                   </location>
                 </prev>

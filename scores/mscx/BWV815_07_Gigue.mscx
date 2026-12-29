@@ -472,13 +472,6 @@
         </Measure>
       <Measure>
         <voice>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
-        <voice>
           <Chord>
             <durationType>eighth</durationType>
             <Note>
@@ -524,13 +517,6 @@
           </voice>
         </Measure>
       <Measure>
-        <voice>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
         <voice>
           <Chord>
             <durationType>eighth</durationType>
@@ -578,13 +564,6 @@
         </Measure>
       <Measure>
         <voice>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
-        <voice>
           <Chord>
             <durationType>eighth</durationType>
             <Note>
@@ -630,13 +609,6 @@
           </voice>
         </Measure>
       <Measure>
-        <voice>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
         <voice>
           <Chord>
             <durationType>eighth</durationType>
@@ -686,13 +658,6 @@
         <LayoutBreak>
           <subtype>line</subtype>
           </LayoutBreak>
-        <voice>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
         <voice>
           <Chord>
             <durationType>eighth</durationType>
@@ -744,13 +709,6 @@
             <concertClefType>G</concertClefType>
             <transposingClefType>G</transposingClefType>
             </Clef>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
-        <voice>
           <Chord>
             <durationType>eighth</durationType>
             <Note>
@@ -797,13 +755,6 @@
         </Measure>
       <Measure>
         <voice>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
-        <voice>
           <Chord>
             <durationType>eighth</durationType>
             <Note>
@@ -850,16 +801,8 @@
         </Measure>
       <Measure>
         <voice>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
-        <voice>
           <Chord>
             <durationType>eighth</durationType>
-            <StemDirection>up</StemDirection>
             <Note>
               <pitch>67</pitch>
               <tpc>15</tpc>
@@ -867,7 +810,6 @@
             </Chord>
           <Chord>
             <durationType>eighth</durationType>
-            <StemDirection>up</StemDirection>
             <Note>
               <pitch>68</pitch>
               <tpc>10</tpc>
@@ -875,7 +817,6 @@
             </Chord>
           <Chord>
             <durationType>eighth</durationType>
-            <StemDirection>up</StemDirection>
             <Note>
               <pitch>70</pitch>
               <tpc>12</tpc>
@@ -905,13 +846,6 @@
           </voice>
         </Measure>
       <Measure>
-        <voice>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
         <voice>
           <Chord>
             <durationType>eighth</durationType>
@@ -1026,13 +960,6 @@
         <LayoutBreak>
           <subtype>line</subtype>
           </LayoutBreak>
-        <voice>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
         <voice>
           <Chord>
             <durationType>eighth</durationType>
@@ -1149,13 +1076,6 @@
         </Measure>
       <Measure>
         <voice>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
-        <voice>
           <Chord>
             <durationType>eighth</durationType>
             <Note>
@@ -1230,13 +1150,6 @@
         </Measure>
       <Measure>
         <voice>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
-        <voice>
           <Chord>
             <durationType>eighth</durationType>
             <Note>
@@ -1260,14 +1173,13 @@
             </Chord>
           <Chord>
             <durationType>quarter</durationType>
-            <StemDirection>up</StemDirection>
             <Note>
               <pitch>65</pitch>
               <tpc>13</tpc>
               </Note>
             </Chord>
           <Chord>
-            <durationType>16th</durationType>
+            <durationType>32nd</durationType>
             <Note>
               <pitch>72</pitch>
               <tpc>14</tpc>
@@ -1281,7 +1193,7 @@
               </Note>
             </Chord>
           <Chord>
-            <durationType>32nd</durationType>
+            <durationType>16th</durationType>
             <Note>
               <pitch>75</pitch>
               <tpc>11</tpc>
@@ -1291,13 +1203,6 @@
         </Measure>
       <Measure>
         <voice>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
-        <voice>
           <Chord>
             <durationType>eighth</durationType>
             <Note>
@@ -1336,9 +1241,6 @@
           <Chord>
             <durationType>eighth</durationType>
             <Note>
-              <Accidental>
-                <subtype>accidentalNatural</subtype>
-                </Accidental>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
@@ -1349,13 +1251,6 @@
         <LayoutBreak>
           <subtype>line</subtype>
           </LayoutBreak>
-        <voice>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
         <voice>
           <Chord>
             <durationType>eighth</durationType>
@@ -1498,13 +1393,6 @@
           </voice>
         </Measure>
       <Measure>
-        <voice>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
         <voice>
           <Chord>
             <durationType>eighth</durationType>
@@ -1655,16 +1543,8 @@
           <BarLine>
             <subtype>start-repeat</subtype>
             </BarLine>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
-        <voice>
           <Chord>
             <durationType>quarter</durationType>
-            <StemDirection>up</StemDirection>
             <Note>
               <pitch>65</pitch>
               <tpc>13</tpc>
@@ -1672,7 +1552,6 @@
             </Chord>
           <Chord>
             <durationType>eighth</durationType>
-            <StemDirection>up</StemDirection>
             <Note>
               <pitch>58</pitch>
               <tpc>12</tpc>
@@ -1680,7 +1559,6 @@
             </Chord>
           <Chord>
             <durationType>quarter</durationType>
-            <StemDirection>up</StemDirection>
             <Note>
               <pitch>65</pitch>
               <tpc>13</tpc>
@@ -1688,7 +1566,6 @@
             </Chord>
           <Chord>
             <durationType>eighth</durationType>
-            <StemDirection>up</StemDirection>
             <Note>
               <pitch>58</pitch>
               <tpc>12</tpc>
@@ -1698,16 +1575,8 @@
         </Measure>
       <Measure>
         <voice>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
-        <voice>
           <Chord>
             <durationType>eighth</durationType>
-            <StemDirection>up</StemDirection>
             <Note>
               <pitch>63</pitch>
               <tpc>11</tpc>
@@ -1715,7 +1584,6 @@
             </Chord>
           <Chord>
             <durationType>eighth</durationType>
-            <StemDirection>up</StemDirection>
             <Note>
               <pitch>65</pitch>
               <tpc>13</tpc>
@@ -1723,7 +1591,6 @@
             </Chord>
           <Chord>
             <durationType>eighth</durationType>
-            <StemDirection>up</StemDirection>
             <Note>
               <pitch>67</pitch>
               <tpc>15</tpc>
@@ -1731,7 +1598,6 @@
             </Chord>
           <Chord>
             <durationType>eighth</durationType>
-            <StemDirection>up</StemDirection>
             <Note>
               <pitch>65</pitch>
               <tpc>13</tpc>
@@ -1739,7 +1605,6 @@
             </Chord>
           <Chord>
             <durationType>eighth</durationType>
-            <StemDirection>up</StemDirection>
             <Note>
               <pitch>67</pitch>
               <tpc>15</tpc>
@@ -1747,7 +1612,6 @@
             </Chord>
           <Chord>
             <durationType>eighth</durationType>
-            <StemDirection>up</StemDirection>
             <Note>
               <pitch>68</pitch>
               <tpc>10</tpc>
@@ -2092,13 +1956,6 @@
         </Measure>
       <Measure>
         <voice>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
-        <voice>
           <Chord>
             <durationType>eighth</durationType>
             <Note>
@@ -2147,13 +2004,6 @@
         <LayoutBreak>
           <subtype>line</subtype>
           </LayoutBreak>
-        <voice>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
         <voice>
           <Chord>
             <durationType>eighth</durationType>
@@ -2205,13 +2055,6 @@
             <concertClefType>G</concertClefType>
             <transposingClefType>G</transposingClefType>
             </Clef>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
-        <voice>
           <Chord>
             <durationType>eighth</durationType>
             <Note>
@@ -2258,19 +2101,9 @@
         </Measure>
       <Measure>
         <voice>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
-        <voice>
           <Chord>
             <durationType>eighth</durationType>
             <Note>
-              <Accidental>
-                <subtype>accidentalNatural</subtype>
-                </Accidental>
               <pitch>71</pitch>
               <tpc>19</tpc>
               </Note>
@@ -2777,13 +2610,6 @@
         </Measure>
       <Measure>
         <voice>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
-        <voice>
           <Chord>
             <durationType>eighth</durationType>
             <Note>
@@ -2832,13 +2658,6 @@
         <LayoutBreak>
           <subtype>line</subtype>
           </LayoutBreak>
-        <voice>
-          <Rest>
-            <visible>0</visible>
-            <durationType>measure</durationType>
-            <duration>6/8</duration>
-            </Rest>
-          </voice>
         <voice>
           <Chord>
             <durationType>eighth</durationType>

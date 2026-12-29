@@ -73,6 +73,10 @@ BWV813_01_Allemande	7	P 225	16th, 32nd, 32nd, eighth	this edition	eighth, 32nd, 
 BWV813_01_Allemande	7	P 420	16th, 32nd, 32nd, eighth	this edition	eighth, 32nd, 32nd, 16th by the beams, but spaced as the other rhythm (later version)
 BWV813_01_Allemande	7	P 1221	16th, 32nd, 32nd, eighth	this edition	eighth, 32nd, 32nd, 16th by the beams, but spaced as the other rhythm (later version)
 BWV813_01_Allemande	7	P 418	begins so; the second beam runs on to the last G4, a 16th too short	none of these	eighth, 32nd, 32nd, 16th by the beams, but spaced as the other rhythm (later version)
+BWV813_01_Allemande	16	P 418	an eighth, then an eighth rest	this edition	a quarter, in both versions
+BWV813_01_Allemande	16	P 420	an eighth, then an eighth rest	this edition	a quarter, in both versions
+BWV813_01_Allemande	16	P 225	no such note	none of these	a quarter, in both versions
+BWV813_01_Allemande	16	P 1221	another ending of the piece	none of these	a quarter, in both versions
 BWV814_02_Courante	12	P 418	halves, no rest	this edition	the last chord on halves, then an eighth rest on each staff
 BWV814_02_Courante	12	P 1221	halves, no rest	this edition	the last chord on halves, then an eighth rest on each staff
 BWV814_02_Courante	12	P 804	halves, no rest	this edition	the last chord on halves, then an eighth rest on each staff
@@ -81,6 +85,9 @@ BWV814_02_Courante	28	P 1221	halves, no rest	this edition	the last chord on halv
 BWV814_03_Sarabande	8	P 418	16th, eighth	this edition	eighth, 16th by the beam's stub, but spaced as the other rhythm (later version)
 BWV814_03_Sarabande	8	P 1221	16th, eighth	this edition	eighth, 16th by the beam's stub, but spaced as the other rhythm (later version)
 BWV814_03_Sarabande	8	P 804	16th, eighth	this edition	eighth, 16th by the beam's stub, but spaced as the other rhythm (later version)
+BWV815_07_Gigue	20	P 418	two 32nds and a 16th	this edition	a 16th and two 32nds (later version)
+BWV815_07_Gigue	20	P 1221	two 32nds and a 16th	this edition	a 16th and two 32nds (later version)
+BWV815_07_Gigue	20	P 420	a 16th and two 32nds	the NBA	a 16th and two 32nds (later version)
 BWV816_02_Courante	1	P 420	every note with a flag, then eighth rests	this edition	G5 an eighth, the other notes quarters (later version)
 BWV816_02_Courante	1	P 1221	every note with a flag, then eighth rests	this edition	G5 an eighth, the other notes quarters (later version)
 BWV816_02_Courante	1	Peters Ms. 8, 7	every note with a flag, then eighth rests	this edition	G5 an eighth, the other notes quarters (later version)

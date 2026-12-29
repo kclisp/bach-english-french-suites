@@ -12,7 +12,7 @@
     <rights>CC BY-NC-SA 4.0. DCML corpus bach_en_fr_suites 2.2, corrected against the Neue Bach-Ausgabe</rights>
     <encoding>
       <software>MuseScore Studio 4.7.3</software>
-      <encoding-date>2026-12-26</encoding-date>
+      <encoding-date>2026-12-29</encoding-date>
       <supports element="accidental" type="yes"/>
       <supports element="beam" type="yes"/>
       <supports element="print" attribute="new-page" type="yes" value="yes"/>
@@ -847,22 +847,13 @@
       <backup>
         <duration>36</duration>
         </backup>
-      <note default-x="162.4" default-y="-58.46" print-object="no">
-        <rest measure="yes"/>
-        <duration>36</duration>
-        <voice>5</voice>
-        <staff>2</staff>
-        </note>
-      <backup>
-        <duration>36</duration>
-        </backup>
       <note default-x="13" default-y="-103.46">
         <pitch>
           <step>G</step>
           <octave>3</octave>
           </pitch>
         <duration>9</duration>
-        <voice>6</voice>
+        <voice>5</voice>
         <type>eighth</type>
         <dot default-x="31" default-y="-103.46"/>
         <stem>down</stem>
@@ -876,7 +867,7 @@
           <octave>3</octave>
           </pitch>
         <duration>3</duration>
-        <voice>6</voice>
+        <voice>5</voice>
         <type>16th</type>
         <stem>down</stem>
         <staff>2</staff>
@@ -890,9 +881,9 @@
           <octave>4</octave>
           </pitch>
         <duration>9</duration>
-        <voice>6</voice>
+        <voice>5</voice>
         <type>eighth</type>
-        <dot default-x="139.27" default-y="-83.46"/>
+        <dot default-x="139.27" default-y="-73.46"/>
         <stem>down</stem>
         <staff>2</staff>
         <beam number="1">begin</beam>
@@ -904,7 +895,7 @@
           <octave>3</octave>
           </pitch>
         <duration>3</duration>
-        <voice>6</voice>
+        <voice>5</voice>
         <type>16th</type>
         <stem>down</stem>
         <staff>2</staff>
@@ -918,7 +909,7 @@
           <octave>3</octave>
           </pitch>
         <duration>9</duration>
-        <voice>6</voice>
+        <voice>5</voice>
         <type>eighth</type>
         <dot default-x="247.54" default-y="-93.46"/>
         <stem>down</stem>
@@ -932,7 +923,7 @@
           <octave>2</octave>
           </pitch>
         <duration>3</duration>
-        <voice>6</voice>
+        <voice>5</voice>
         <type>16th</type>
         <stem>down</stem>
         <staff>2</staff>

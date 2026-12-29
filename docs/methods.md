@@ -24,11 +24,11 @@ Where each movement stands in the three NBA scans: `page-map.tsv`.
    | BGA (English Suites) | 59.8% | 43.5% |
 3. **Rhythm.** Onsets and lengths were compared in the bars it had read well.
 4. **Ties and doubled heads.** The printed heads of each pitch were counted in every bar read well (1,339 French and 2,217 English bars), and ties and doubled heads were listed.
-5. **Staves and voices.** The staff of each note, and each beam, were compared with DCML's voices.
+5. **Staves and voices.** The staff of each note, and each beam, were compared with DCML's voices. In BWV 811–817 every movement was then read for its voices and lines, with programs that listed the bars to look at (beams, stems, rests and ties that contradict a voice's number). The rule for a voice alone in its staff was applied by a program; every bar it changed was read in the print.
 6. **Other transcriptions** found on the web showed further places to look. They are never the reason for a change.
 
 ## Reading them
-- A marked bar was read in the scan, mostly at 600 dpi. A changed note, length or tie went in when two separate readings by Claude agreed, or when the editor had read it in the print. A few rest on one reading and are still marked `not yet` (815 Gigue, m. 20). Bars the optical reading had garbled or could not match were read too.
+- A marked bar was read in the scan, mostly at 600 dpi. A changed note, length or tie went in when two separate readings by Claude agreed, or when the editor had read it in the print. A few rest on one reading and are still marked `not yet`. Bars the optical reading had garbled or could not match were read too.
 - The moves to the other staff (kind `staff`) rest largely on programs. Of the 564 notes moved in the English Suites, 306 were moved because the optical reading and a second test, for ink at that place on the staff, agreed; 258 were read by Claude. In the French Suites the first 126 come from the optical reading alone. Most of these places are still to confirm.
 - Claude is an AI model by Anthropic. The editor decided on the rules, on the places where this edition differs from the NBA, and on those marked as checked.
 - At the departures and some other places the manuscripts were read in the libraries' scans: `manuscripts/`. Only these places were read, not the whole manuscripts.

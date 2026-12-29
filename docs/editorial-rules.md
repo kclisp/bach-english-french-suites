@@ -12,7 +12,10 @@
 7. An ornament written out in notes is text; an ornament sign or a small grace note is not touched (and not checked).
 
 ## Voices and staves
-8. **One beam is one voice**, also when it crosses the staves. Between beams, stems, ties and rests decide. A tie keeps the voice.
+8. **One beam is one voice**, also when it crosses the staves. Between beams, stems, ties and rests decide.
+   - **The numbers**, as notation programs have them (BWV 811–817; the other suites still have DCML's): where two voices or their printed rests stand side by side in a staff, the one with its stems up is 1 and the one with its stems down 2; a third is 3 with stems up, 4 with stems down. A voice alone in its staff is 1, whichever way its stems point. A beam keeps one number. So a voice's number can change within a bar, and a note held over the bar line can be 1 before it and 2 after it.
+   - A chord on one stem stays in one voice or in several, as DCML has it.
+   - **The lines** (column `line` in the note tables of BWV 811–817) say which note goes on to which, across bars, staves and rests; the voice's number doesn't say it. Every note is in one line, and a line has one note at a time, so a chord has a line for each of its notes. A line that is silent for a bar ends. Where the print leaves it open, the nearer note is usually the next one: such places are a reading, not a fact of the print. The column is empty for grace notes and first endings. In `notes/line_links.tsv`, `joins` is a line that ends in a note of another, `splits` a line that begins from a note of another, `arpeggio` a broken chord whose held notes are one voice though they are in several lines.
 9. **The staff is only where a note is drawn.** A note written on the other staff keeps its voice (in the tables in `notes`, `staff` is the voice's staff and `staff_shown` the one it is drawn on; in `changes/changes.tsv`, `staff` is the one it is drawn on).
 
 ## Bars and signatures

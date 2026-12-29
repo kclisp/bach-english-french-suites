@@ -3255,10 +3255,6 @@
           <Chord>
             <durationType>half</durationType>
             <Note>
-              <pitch>62</pitch>
-              <tpc>16</tpc>
-              </Note>
-            <Note>
               <pitch>66</pitch>
               <tpc>20</tpc>
               </Note>
@@ -3266,6 +3262,15 @@
           <BarLine>
             <subtype>end</subtype>
             </BarLine>
+          </voice>
+        <voice>
+          <Chord>
+            <durationType>half</durationType>
+            <Note>
+              <pitch>62</pitch>
+              <tpc>16</tpc>
+              </Note>
+            </Chord>
           </voice>
         </Measure>
       </Staff>

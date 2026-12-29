@@ -2326,16 +2326,6 @@
             </Chord>
           <Chord>
             <durationType>eighth</durationType>
-            <Spanner type="Slur">
-              <Slur>
-                </Slur>
-              <next>
-                <location>
-                  <measures>1</measures>
-                  <fractions>-1/8</fractions>
-                  </location>
-                </next>
-              </Spanner>
             <Note>
               <pitch>69</pitch>
               <tpc>17</tpc>

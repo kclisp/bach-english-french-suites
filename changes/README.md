@@ -16,7 +16,7 @@ A note held over the bar line is listed only where it begins, so a later bar can
 | `nba` | what the NBA prints where it differs from this edition; `as ours`: no difference is known |
 | `nba_earlier_version`, `bga` | the same for the NBA's Version A (French Suites) and the Bach-Gesellschaft edition: `as ours`, `as DCML`, `another reading`, or empty where it was not recorded |
 | `copies_read` | how many manuscript copies were read at the place (`../manuscripts/`) |
-| `seen` | checked by the editor: `yes`, `in part`, `not yet` |
+| `seen` | checked by the editor: `yes`, `in part`, `not yet`; `rule`: the editor approved the rule and a sample of its places (kind `voice alone`) |
 | `id` | the same for all rows of one place |
 
 `notation.tsv` lists what the corrections did to the notation around the notes.

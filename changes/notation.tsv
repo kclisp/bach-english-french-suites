@@ -5,8 +5,9 @@ BWV806_02_Allemande	10	2	0.0	rest put in, hidden	half
 BWV806_02_Allemande	9	2	0.5	rest put in, hidden	half
 BWV806_02_Allemande	3	2	0.25	rest put in, hidden	half
 BWV806_04_Courante_II	21	2	1.25	rest put in, hidden	quarter
+BWV806_04_Courante_II	23	1		slur left out	
 BWV806_06_Double_II	13	1		written in another MuseScore voice	A5: voice 1, written in 3
-BWV806_06_Double_II	13	1	0.75	mark moved to another chord	slur
+BWV806_06_Double_II	13	1	0.75	mark written in the note's new voice	slur
 BWV806_09_Bouree_II	26	2		slur left out	
 BWV807_02_Allemande	6	1		written in another MuseScore voice	G5: voice 1, written in 3
 BWV807_02_Allemande	1	1		slur left out	
@@ -48,68 +49,139 @@ BWV810_03_Courante	1	1		written in another MuseScore voice	A4 C5: voice 1, writt
 BWV810_03_Courante	25	2	0.5	rest put in	quarter
 BWV810_03_Courante	25	2	1.0	rest put in	quarter
 BWV810_03_Courante	24	2	1.0	rest put in	quarter
-BWV810_03_Courante	8	1	1.25	mark moved to another chord	staccatissimo
+BWV810_03_Courante	8	1	1.25	mark written in the note's new voice	staccatissimo
 BWV811_01_Prelude	97	1		written in another MuseScore voice	A4: voice 1, written in 2
 BWV811_01_Prelude	97	2		written in another MuseScore voice	C4 F#3: voice 1, written in 3
 BWV811_01_Prelude	109	1		written in another MuseScore voice	F4: voice 1, written in 2
-BWV811_01_Prelude	97	2	0.75	mark moved to another chord	grace note
+BWV811_01_Prelude	149	2	0.75	rest put in, hidden	quarter
+BWV811_01_Prelude	148	2	0.0	rest put in, hidden	16th
+BWV811_01_Prelude	143	2	0.375	rest put in, hidden	quarter
+BWV811_01_Prelude	120	2	0.375	rest put in, hidden	16th
+BWV811_01_Prelude	112	2	0.125	rest put in, hidden	16th
+BWV811_01_Prelude	87	2	0.375	rest put in, hidden	quarter
+BWV811_01_Prelude	40	2	0.75	rest put in, hidden	quarter
+BWV811_01_Prelude	39	2	0.0	rest put in, hidden	16th
+BWV811_01_Prelude	6	2	0.375	rest put in, hidden	quarter
+BWV811_01_Prelude	157	1	0.375	rest put in, hidden	16th
+BWV811_01_Prelude	141	1	0.0	rest put in, hidden	16th
+BWV811_01_Prelude	48	1	0.375	rest put in, hidden	16th
+BWV811_01_Prelude	97	2	0.75	mark written in the note's new voice	grace note
+BWV811_01_Prelude	27	1	0.375	mark written in the note's new voice	mordent
+BWV811_01_Prelude	15	1	0.375	rest put in	quarter
 BWV811_02_Allemande	2	1		written in another MuseScore voice	G4: voice 1, written in 2
 BWV811_02_Allemande	3	1		written in another MuseScore voice	G4: voice 1, written in 2
 BWV811_02_Allemande	4	2		written in another MuseScore voice	F3: voice 2, written in 1
+BWV811_02_Allemande	14	2	0.25	rest put in, hidden	half
 BWV811_02_Allemande	7	2	0.625	rest put in, hidden	16th
+BWV811_02_Allemande	4	2	0.25	rest put in, hidden	quarter
 BWV811_02_Allemande	4	2	0.6875	rest put in, hidden	16th
-BWV811_02_Allemande	4	2	0.75	rest put in, hidden	quarter
-BWV811_02_Allemande	4	2	0.5	mark moved to another chord	slur
+BWV811_02_Allemande	13	2	0.75	mark written in the note's new voice	mordent
+BWV811_02_Allemande	9	2	0.25	mark written in the note's new voice	short trill
+BWV811_02_Allemande	4	2	0.5	mark written in the note's new voice	slur
 BWV811_03_Courante	32	2	0.5	rest put in, hidden	quarter
+BWV811_03_Courante	25	1	0.5	mark written in the note's new voice	short trill
+BWV811_03_Courante	23	1	0.0	mark written in the note's new voice	slur, grace note
+BWV811_03_Courante	22	1	0.0	mark written in the note's new voice	short trill
+BWV811_03_Courante	19	1	1.0	mark written in the note's new voice	short trill
+BWV811_03_Courante	15	1	0.0	mark written in the note's new voice	short trill
+BWV811_03_Courante	14	1	0.0	mark written in the note's new voice	short trill
+BWV811_03_Courante	14	1	1.0	mark written in the note's new voice	short trill
+BWV811_03_Courante	8	1	0.0	mark written in the note's new voice	short trill
+BWV811_03_Courante	8	1	1.0	mark written in the note's new voice	mordent
+BWV811_05_Double	13	2	0.0	rest put in, hidden	half
+BWV811_08_Gigue	31	2	0.125	rest put in, hidden	16th
 BWV811_08_Gigue	19	2	0.0	rest put in, hidden	eighth
 BWV811_08_Gigue	19	2	0.1875	rest put in, hidden	eighth
 BWV811_08_Gigue	19	2	0.375	rest put in, hidden	eighth
+BWV811_08_Gigue	19	2	0.6875	rest put in, hidden	16th
 BWV811_08_Gigue	18	2	0.0	rest put in, hidden	eighth
 BWV811_08_Gigue	18	2	0.1875	rest put in, hidden	eighth
 BWV811_08_Gigue	18	2	0.375	rest put in, hidden	eighth
 BWV811_08_Gigue	18	2	0.5625	rest put in, hidden	eighth
 BWV811_08_Gigue	17	2	0.375	rest put in, hidden	eighth
 BWV811_08_Gigue	17	2	0.5625	rest put in, hidden	eighth
-BWV811_08_Gigue	56	1	0.4375	mark moved to another chord	grace note
-BWV812_01_Allemande	8	2	0.5	mark moved to another chord	mordent
+BWV811_08_Gigue	56	1	0.4375	mark written in the note's new voice	grace note
+BWV812_01_Allemande	8	2	0.5	mark written in the note's new voice	mordent
+BWV812_01_Allemande	6	2	0.75	mark written in the note's new voice	mordent
+BWV812_01_Allemande	5	2	0.875	mark written in the note's new voice	short trill
+BWV812_01_Allemande	4	2	0.25	mark written in the note's new voice	mordent
+BWV812_01_Allemande	7	2	0.75	rest put in, hidden	16th
+BWV812_01_Allemande	5	2	0.75	rest put in, hidden	16th
+BWV812_02_Courante	20	2	0.375	rest put in, hidden	eighth
+BWV812_02_Courante	20	2	0.5	rest put in, hidden	half
 BWV812_02_Courante	16	2	0.5	rest put in, hidden	half
+BWV812_02_Courante	16	2	1.0	rest put in, hidden	eighth
 BWV812_02_Courante	3	2	1.125	rest put in, hidden	eighth
 BWV812_02_Courante	2	2	0.5	rest put in, hidden	quarter
+BWV812_02_Courante	22	1	0.5	arpeggio written on a second chord too	
 BWV812_02_Courante	14	1	0.5	arpeggio written on a second chord too	
-BWV812_03_Sarabande	24	1		written in another MuseScore voice	G4: voice 2, written in 3
-BWV812_03_Sarabande	24	1		written in another MuseScore voice	F#4: voice 2, written in 3
+BWV812_02_Courante	19	1	1.0	mark written in the note's new voice	slur
+BWV812_02_Courante	19	1	1.375	mark written in the note's new voice	slur
+BWV812_03_Sarabande	14	2	0.25	rest put in, hidden	eighth
 BWV813_01_Allemande	12	2	0.5	rest put in, hidden	eighth
+BWV813_01_Allemande	10	2	0.25	rest put in, hidden	eighth
+BWV813_01_Allemande	9	2	0.75	rest put in, hidden	eighth
+BWV813_01_Allemande	7	2	0.25	rest put in, hidden	eighth
+BWV813_01_Allemande	10	1	0.0	rest put in, hidden	16th
+BWV813_01_Allemande	1	1	0.5	mark written in the note's new voice	short trill
 BWV813_02_Courante	30	1	0.125	rest put in, hidden	quarter
 BWV813_03_Sarabande	17	2	0.125	rest put in, hidden	quarter
 BWV813_03_Sarabande	17	2	0.5	rest put in, hidden	quarter
 BWV814_02_Courante	13	2	1.25	rest put in, hidden	quarter
-BWV814_02_Courante	12	2	0.5	rest put in, hidden	quarter
-BWV814_02_Courante	28	1	0.0	rest put in, hidden	whole
-BWV814_02_Courante	28	1	1.0	rest put in, hidden	quarter
+BWV814_02_Courante	6	2	0.75	rest put in, hidden	quarter
+BWV814_02_Courante	9	1	1.0	mark written in the note's new voice	trill
 BWV814_03_Sarabande	24	2	0.375	rest put in, hidden	eighth
 BWV814_03_Sarabande	8	2	0.375	rest put in, hidden	quarter
-BWV814_03_Sarabande	18	1	0.0	rest put in, hidden	16th
+BWV814_04_Gavotte	32	1		written in another MuseScore voice	D4: voice 2, written in 3
 BWV814_04_Gavotte	28	2	0.75	rest put in, hidden	quarter
+BWV814_04_Gavotte	31	1	0.5	mark written in the note's new voice	short trill
 BWV815_01_Allemande	13	1		written in another MuseScore voice	Eb4: voice 5, written in 1 of the other staff
-BWV815_01_Allemande	20	2		written in another MuseScore voice	Eb3: voice 1, written in 3
-BWV815_01_Allemande	13	2	0.0	rest put in, hidden	half
+BWV815_01_Allemande	20	2	0.625	rest put in, hidden	eighth
+BWV815_01_Allemande	13	2	0.5	rest put in, hidden	quarter
 BWV815_02_Courante	36	2	0.25	rest put in	eighth
 BWV815_02_Courante	2	2	0.25	rest put in, hidden	eighth
-BWV815_03_Sarabande	14	2	0.0	rest put in, hidden	quarter
-BWV815_03_Sarabande	13	2	0.0	rest put in, hidden	quarter
-BWV815_03_Sarabande	15	1	0.0	rest put in, hidden	half
+BWV815_03_Sarabande	6	1	0.625	rest put in, hidden	eighth
 BWV815_05_Air	10	1	0.1875	rest put in, hidden	16th
 BWV815_05_Air	9	1	0.1875	rest put in, hidden	16th
-BWV815_05_Air	8	1	0.0	rest put in, hidden	quarter
 BWV815_05_Air	8	1	0.375	rest put in, hidden	eighth
-BWV816_01_Allemande	17	2	0.75	rest put in, hidden	eighth
-BWV816_01_Allemande	11	2	0.0	rest put in, hidden	half
+BWV816_01_Allemande	24	2	0.0	rest put in, hidden	quarter
+BWV816_01_Allemande	18	2	0.625	rest put in, hidden	eighth
+BWV816_01_Allemande	14	2	0.75	rest put in, hidden	16th
+BWV816_01_Allemande	12	2	0.0	rest put in, hidden	quarter
 BWV816_01_Allemande	11	2	0.5	rest put in, hidden	eighth
-BWV816_02_Courante	8	2		written in another MuseScore voice	G4: voice 1, written in 2
-BWV816_02_Courante	8	2		written in another MuseScore voice	F#4: voice 1, written in 2
-BWV816_02_Courante	8	2		written in another MuseScore voice	E4: voice 1, written in 2
+BWV816_01_Allemande	17	1	0.25	mark written in the note's new voice	mordent
+BWV816_01_Allemande	14	1	0.75	mark written in the note's new voice	mordent
+BWV816_02_Courante	8	2	0.3125	rest put in	eighth
 BWV816_02_Courante	1	2	0.125	rest put in	eighth
 BWV816_03_Sarabande	38	1		slur left out	
-BWV816_06_Loure	12	2	0.5	rest put in, hidden	quarter
+BWV816_04_Gavotte	10	1	0.0	arpeggio written on a second chord too	
+BWV816_06_Loure	7	2	1.0	mark written in the note's new voice	staccato
+BWV816_06_Loure	7	2	1.25	mark written in the note's new voice	staccato
+BWV816_06_Loure	1	1	0.0	mark written in the note's new voice	slur, grace note
+BWV816_06_Loure	6	2	0.75	rest put in, hidden	16th
+BWV816_06_Loure	4	2	1.25	rest put in, hidden	quarter
 BWV816_06_Loure	13	1	1.0	rest put in, hidden	quarter
+BWV816_07_Gigue	52	2	0.3125	rest put in, hidden	16th
+BWV816_07_Gigue	38	2	0.5625	rest put in, hidden	eighth
+BWV816_07_Gigue	30	2	0.5625	rest put in, hidden	eighth
+BWV816_07_Gigue	14	1	0.125	rest put in, hidden	16th
+BWV816_07_Gigue	10	1	0.5625	rest put in, hidden	eighth
+BWV816_07_Gigue	14	2	0.0	rest put in	eighth
 BWV817_02_Courante	18	1	0.0	rest put in, hidden	quarter
+BWV817_02_Courante	8	1	0.25	mark written in the note's new voice	slur
+BWV817_03_Sarabande	22	2	0.25	mark written in the note's new voice	trill
+BWV817_03_Sarabande	18	2	0.25	mark written in the note's new voice	trill
+BWV817_03_Sarabande	12	2	0.71875	mark written in the note's new voice	slur
+BWV817_03_Sarabande	10	2	0.6875	mark written in the note's new voice	slur
+BWV817_03_Sarabande	12	1	0.25	arpeggio written on a second chord too	
+BWV817_03_Sarabande	10	1	0.25	arpeggio written on a second chord too	
+BWV817_08_Menuett	21	1	0.25	mark written in the note's new voice	slur
+BWV817_08_Menuett	21	1	0.375	mark written in the note's new voice	slur
+BWV817_08_Menuett	21	1	0.5	mark written in the note's new voice	slur
+BWV817_08_Menuett	21	1	0.625	mark written in the note's new voice	slur
+BWV817_08_Menuett	13	1	0.25	mark written in the note's new voice	slur
+BWV817_08_Menuett	13	1	0.625	mark written in the note's new voice	slur
+BWV817_08_Menuett	12	1	0.0	mark written in the note's new voice	slur
+BWV817_08_Menuett	12	1	0.625	mark written in the note's new voice	slur
+BWV817_08_Menuett	11	1	0.0	mark written in the note's new voice	slur
+BWV817_08_Menuett	11	1	0.625	mark written in the note's new voice	slur

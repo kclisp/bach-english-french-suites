@@ -199,6 +199,19 @@ The lower voice at beat 3, A4 G4 F♯4 G4: 16th, 32nd, 32nd, eighth (this editio
 
 The NBA: eighth, 32nd, 32nd, 16th by the beams, but spaced as the other rhythm (later version).
 
+### BWV 813, Allemande, m. 16
+
+The second voice's F♯4 at beat 3: an eighth and an eighth rest (this edition, DCML), or a quarter (the NBA)?
+
+| copy (shelfmark) | written by | when | reads | agrees with |
+|---|---|---|---|---|
+| P 418 | B. C. Kayser | in stages, about 1720 to 1731 | an eighth, then an eighth rest | this edition |
+| P 420 | J. C. Vogler | about 1725 | an eighth, then an eighth rest | this edition |
+| P 225 | Anna Magdalena Bach | from 1725 | no such note | none of these |
+| P 1221 | H. N. Gerber | 1725 | another ending of the piece | none of these |
+
+The NBA: a quarter, in both versions. None of the copies read has the quarter.
+
 ### BWV 814, Courante, m. 12
 
 How the last chord of the part is written: halves alone (this edition holds it to the end of the bar), or halves and an eighth rest (the NBA)?
@@ -233,6 +246,18 @@ Beat 2, A3 F♯3: 16th, eighth (this edition, DCML, the NBA's earlier version), 
 | P 804 | unknown scribe | 1726/27 | 16th, eighth | this edition |
 
 The NBA: eighth, 16th by the beam's stub, but spaced as the other rhythm (later version).
+
+### BWV 815, Gigue, m. 20
+
+The last eighth, C5 D5 E♭5: two 32nds and a 16th (this edition, DCML, the NBA's earlier version), or a 16th and two 32nds (its later version)?
+
+| copy (shelfmark) | written by | when | reads | agrees with |
+|---|---|---|---|---|
+| P 418 | B. C. Kayser | in stages, about 1720 to 1731 | two 32nds and a 16th | this edition |
+| P 1221 | H. N. Gerber | 1725 | two 32nds and a 16th | this edition |
+| P 420 | J. C. Vogler | about 1725 | a 16th and two 32nds | the NBA |
+
+The NBA: a 16th and two 32nds (later version).
 
 ### BWV 816, Courante, m. 1
 

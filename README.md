@@ -1,16 +1,16 @@
 # Bach's English and French Suites, corrected
 
-BWV 806–817 as MuseScore files, MusicXML and note tables: the [transcription](https://github.com/DCMLab/bach_en_fr_suites) by the Digital and Cognitive Musicology Lab (DCML, version 2.2), corrected against the New Bach Edition (*Neue Bach-Ausgabe*, NBA). Every change is listed, with the reason. At 20 places this edition follows the manuscripts against the NBA; what each manuscript has there is listed too. The last chords of repeated parts follow a rule of their own (rule 4 in `docs/editorial-rules.md`).
+BWV 806–817 as MuseScore files, MusicXML and note tables: the [transcription](https://github.com/DCMLab/bach_en_fr_suites) by the Digital and Cognitive Musicology Lab (DCML, version 2.2), corrected against the New Bach Edition (*Neue Bach-Ausgabe*, NBA). Every change is listed, with the reason. At 22 places this edition follows the manuscripts against the NBA; what each manuscript has there is listed too. The last chords of repeated parts follow a rule of their own (rule 4 in `docs/editorial-rules.md`).
 
-**Draft.** A *place* is one bar with one kind of change, however many notes change in it. 265 of the 703 places in the list have not been checked by the editor yet, 6 of them only in part; 241 of the 265 change only the staff a note is written on. The list marks each one. Only French Suite 1 was read through against the NBA; in the others, mainly the bars a program had marked.
+**Draft.** A *place* is one bar with one kind of change, however many notes change in it. 263 of the 1093 places in the list have not been checked by the editor yet, 6 of them only in part; 242 of the 263 change only the staff a note is written on. 314 more places only give a voice another number, by a rule the editor approved with a sample of them. The list marks each one. Only French Suite 1 was read through against the NBA; in the others, mainly the bars a program had marked.
 
 ## What is here
 
 | folder | what |
 |---|---|
 | `scores/mscx`, `scores/musicxml` | 89 movements, one file each |
-| `notes` | one table per movement, in DCML's columns: every written note with bar, onset, length, spelling, voice and ties; one column added (`staff_shown`) |
-| `changes/changes.tsv` | every note that differs from DCML's score: 694 places in 594 bars and 76 movements; and 9 places where only the NBA differs and DCML's note stays. `changes.json` has the same, grouped by place |
+| `notes` | one table per movement, in DCML's columns: every written note with bar, onset, length, spelling, voice and ties; two columns added: `staff_shown`, the staff the note is drawn on, and, in BWV 811–817, `line`, the melodic line it belongs to. `line_links.tsv`: the 30 places where one line joins another or parts from it |
+| `changes/changes.tsv` | every note that differs from DCML's score: 1083 places in 856 bars and 79 movements; and 10 places where only the NBA differs and DCML's note stays. `changes.json` has the same, grouped by place |
 | `changes/notation.tsv` | what the corrections did to the notation around the notes: a rest put in, a slur left out, a mark moved |
 | `manuscripts` | the places where this edition differs from the NBA, and what each manuscript has there (`departures.md`; as a table, `readings.tsv`) |
 | `docs` | the editorial rules, the known gaps, the methods, the page maps |
@@ -23,14 +23,15 @@ BWV 806–817 as MuseScore files, MusicXML and note tables: the [transcription](
 | kind | places | not yet checked | meaning |
 |---|---:|---:|---|
 | DCML alone | 204 | 2 | DCML's reading is in none of the prints recorded, so it is probably a slip of the transcription (at some places in the French Suites the BGA was not recorded) |
-| later version | 75 | 8 | French Suites: DCML has the NBA's earlier version, this edition the later one |
-| NBA, not BGA | 54 | 2 | DCML has the BGA's reading, this edition the NBA's |
+| later version | 75 | 6 | French Suites: DCML has the NBA's earlier version, this edition the later one |
+| NBA, not BGA | 53 | 1 | DCML has the BGA's reading, this edition the NBA's |
 | NBA | 15 | 3 | the NBA's reading; it was not recorded for every print whether it has DCML's |
-| departure | 20 | none | this edition follows the manuscripts against the NBA |
+| departure | 22 | none | this edition follows the manuscripts against the NBA |
 | part end | 10 | none | the last chord of a repeated part lasts to the end of its bar |
-| two stems | 30 | 3 | a head with two stems is two notes, one with one stem is one |
-| voice | 47 | 6 | a note belongs to another voice |
-| staff | 246 | 241 | a note is written on the other staff; its voice stays |
+| two stems | 30 | 4 | a head with two stems is two notes, one with one stem is one |
+| voice | 121 | 5 | a note belongs to another voice |
+| voice alone | 314 | by rule | only the voice's number changes: a voice alone in its staff is voice 1 |
+| staff | 247 | 242 | a note is written on the other staff; its voice stays |
 | key signature | 1 | none | the signature the print has; no note changes |
 | time signature | 1 | none | 3/2 for DCML's 6/4; no note changes |
 
@@ -38,7 +39,7 @@ BWV 806–817 as MuseScore files, MusicXML and note tables: the [transcription](
 
 - The English Suites follow NBA V/7 (ed. Alfred Dürr, 1979), the French Suites NBA V/8, Version B, the later of the two versions it prints (Dürr, 1980): the main text, without Dürr's additions (dotted ties, bracketed dots, small notes).
 - Where this edition differs from the NBA, it rests on the manuscripts, not on other editions.
-- Voices follow the print's beams, stems and ties; one beam is one voice, also across the staves.
+- Voices follow the print's beams, stems and rests; one beam is one voice, also across the staves. In BWV 811–817 every movement was read for this. `voice` is the voice of the notation; which note goes on to which is another question, and `line` answers it.
 - Ornaments, grace notes, slurs, articulation and rests are DCML's and **have not been compared**.
 
 The rules in full: `docs/editorial-rules.md`. What is missing or unchecked: `docs/known-gaps.md`.
